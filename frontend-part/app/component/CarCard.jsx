@@ -2,17 +2,13 @@
 import { dummyCarData, assets } from '../assets/assets'
 import Image from 'next/image'
 import { useRouter } from 'next/navigation';
- const CarCard = () => {
+ const CarCard = ({car}) => {
     const currency = process.env.NEXT_PUBLIC_CURRENCY
     const router= useRouter()
   return (
-    
-    <div>
-      <div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-10 p-5'>
-      {dummyCarData.slice(0,3).map((car,index) => (
+  
         <div
          onClick={()=> router.push(`/car-details/${car._id}`)}
-          key={index}
           className='group rounded-xl overflow-hidden shadow-lg hover:-translate-y-1 transition-all duration-500 cursor-pointer'>
           <div className='relative h-48 overflow-hidden'>
             <Image
@@ -50,9 +46,7 @@ import { useRouter } from 'next/navigation';
             </div>
           </div>
          </div>
-         ))}
-      </div>
-    </div>
+        
   )
 }
 export default CarCard
