@@ -108,7 +108,7 @@ export const dymmyUserData={
 
 export const dummyCarData = [
     {
-        "_id": "67ff5bc069c03d4e45f30b77",
+        "_id": "67ff5bc069c03d9890e45f30b77",
         "owner": "67fe3467ed8a8fe17d0ba6e2",
         "brand": "BMW",
         "model": "X5",
@@ -125,7 +125,7 @@ export const dummyCarData = [
         "createdAt": "2025-04-16T07:26:56.215Z",
     },
     {
-        "_id": "67ff6b758f1b3684286a2a65",
+        "_id": "67ff6b7583684286a2a65",
         "owner": "67fe3467ed8a8fe17d0ba6e2",
         "brand": "Toyota",
         "model": "Corolla",
@@ -174,7 +174,24 @@ export const dummyCarData = [
         "description": "This is a mid-size luxury sedan produced by Toyota. The Corolla made its debut in 2008 as the first sedan ever produced by Toyota.",
         "isAvaliable": true,
         "createdAt": "2025-04-17T06:15:47.318Z",
-    }
+    },
+     {
+        "_id": "67ff5bc069c03d4e45f30b77",
+        "owner": "67fe3467ed8a8fe17d0ba6e2",
+        "brand": "TATA",
+        "model": "H5",
+        "image": car_image1,
+        "year": 2012,
+        "category": "SUV",
+        "seating_capacity": 4,
+        "fuel_type": "Hybrid",
+        "transmission": "Semi-Automatic",
+        "pricePerDay": 300,
+        "location": "New York",
+        "description": "The BMW X5 is a mid-size luxury SUV produced by BMW. The X5 made its debut in 1999 as the first SUV ever produced by BMW.",
+        "isAvaliable": true,
+        "createdAt": "2025-04-16T07:26:56.215Z",
+    },
 ];
 
 export const dummyMyBookingsData = [
